@@ -9,6 +9,9 @@
     <AdditionalFiles Include="BuildIgnore\MutantMod-zh-Hans.hjson.old" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Remove="BuildIgnore\**" />
+    <EmbeddedResource Remove="BuildIgnore\**" />
+    <None Remove="BuildIgnore\**" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="Fargowiltas">
